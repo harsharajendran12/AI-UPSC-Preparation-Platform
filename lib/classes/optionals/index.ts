@@ -11,5 +11,6 @@ import { chemistry } from './chemistry';
 import { civilEngineering } from './civil-engineering';
 import { commerce } from './commerce';
 import { economics } from './economics';
+import { electricalEngineering } from './electrical-engineering';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering];
