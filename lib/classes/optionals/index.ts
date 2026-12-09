@@ -14,5 +14,6 @@ import { economics } from './economics';
 import { electricalEngineering } from './electrical-engineering';
 import { geography } from './geography';
 import { geology } from './geology';
+import { history } from './history';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history];
