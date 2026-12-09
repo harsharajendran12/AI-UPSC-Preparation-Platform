@@ -1,0 +1,103 @@
+// History of India — ancient and medieval (Prelims GS; GS I). Draft teaching content: review before release.
+import { expand, type CompactLesson } from './compact';
+
+const L: CompactLesson[] = [
+  {
+    id: 'harappan-vedic', at: ['history', 'ancient-india', 'harappan-vedic'],
+    title: 'The Harappan Civilisation and the Vedic Age',
+    description: 'India’s first urban civilisation and the society, religion and economy of the Vedic period.',
+    objectives: ['Describe the features of Harappan towns and economy', 'Compare Early and Later Vedic society', 'Identify important sites and texts'],
+    segments: [
+      ['Harappan towns', 'The Harappan or Indus Valley Civilisation (about 2600–1900 BCE at its mature stage) had planned towns with grid streets, covered drains, standardised burnt bricks and weights. Major sites include Harappa, Mohenjo-daro, Dholavira, Lothal, Kalibangan and Rakhigarhi. Its script remains undeciphered.', ['Mature phase c. 2600–1900 BCE', 'Grid planning and covered drains', 'Standardised bricks and weights', 'Undeciphered script'], 'Harappan cities were carefully planned, with drains and straight roads, long before most of the world had such towns.', 'Lothal in Gujarat had a dockyard, showing maritime trade.', 'Prelims frequently asks you to match sites with features or present-day states.'],
+      ['Economy and decline', 'Harappans grew wheat, barley and cotton, domesticated animals, and traded with Mesopotamia, where Indus seals have been found. Decline after about 1900 BCE is linked to climate change, shifting rivers and the decline of trade rather than a single invasion.', ['Agriculture: wheat, barley, cotton', 'Trade with Mesopotamia', 'Seals with animal motifs', 'Gradual decline linked to climate and rivers'], 'Farming and long-distance trade made Harappan cities rich; changes in climate and rivers slowly weakened them.', 'The Great Bath at Mohenjo-daro suggests ritual bathing practices.', 'Avoid stating the "Aryan invasion" as the cause; scholarship now stresses multiple, gradual factors.'],
+      ['The Vedic Age', 'The Early Vedic period (about 1500–1000 BCE) is known from the Rigveda: a pastoral, tribal society with assemblies such as the sabha and samiti. In the Later Vedic period (about 1000–600 BCE), agriculture expanded in the Ganga plains, the varna system became rigid, kingship grew stronger and rituals became elaborate.', ['Rigveda: Early Vedic society', 'Sabha and samiti assemblies', 'Later Vedic: agriculture and stronger kingship', 'Varna system becomes rigid'], 'Early Vedic people were mainly herders; later they settled as farmers, and society became more unequal.', 'The use of iron, called krishna ayas, helped clear forests in the Ganga plains in the Later Vedic period.', 'Compare Early and Later Vedic periods in a table for quick revision.'],
+    ],
+    terms: [['Citadel', 'Raised fortified area in Harappan towns'], ['Sabha and samiti', 'Vedic tribal assemblies'], ['Varna', 'Fourfold social classification in Vedic society']],
+    facts: ['Dholavira is a UNESCO World Heritage Site', 'Rigveda is the oldest Veda', 'Harappan script is undeciphered'],
+    dates: [['c. 2600–1900 BCE', 'Mature Harappan phase'], ['c. 1500–1000 BCE', 'Early Vedic period'], ['c. 1000–600 BCE', 'Later Vedic period']],
+    examples: ['Great Bath, Mohenjo-daro', 'Dockyard at Lothal'],
+    quiz: [
+      ['A dockyard has been found at which Harappan site?', ['Kalibangan', 'Lothal', 'Harappa', 'Banawali'], 1, 'Lothal in Gujarat had a dockyard.'],
+      ['The sabha and samiti were:', ['Harappan temples', 'Vedic assemblies', 'Mauryan officials', 'Gupta coins'], 1, 'They were Vedic popular assemblies.'],
+      ['Which Harappan site is in Haryana?', ['Lothal', 'Dholavira', 'Rakhigarhi', 'Mohenjo-daro'], 2, 'Rakhigarhi is in Haryana.'],
+    ],
+    compare: ['Early and Later Vedic', ['Early Vedic', 'Later Vedic'], [['Economy', 'Mainly pastoral', 'Settled agriculture'], ['Polity', 'Tribal assemblies strong', 'Kingship stronger'], ['Society', 'Relatively flexible', 'Rigid varna system']]],
+    faqs: [[['decline', 'why harappan end'], 'Why did the Harappan Civilisation decline?', 'Scholars point to several gradual factors: climate change and weaker monsoons, shifting or drying rivers such as the Ghaggar-Hakra, and declining trade. No single cause explains it.'], [['religion', 'harappan god'], 'What do we know about Harappan religion?', 'Evidence includes terracotta female figurines, seals with animals and a figure sometimes called "proto-Shiva", and fire altars at some sites, but interpretations remain tentative.']],
+    recap: 'The Harappan Civilisation built planned cities with wide trade links before declining gradually, while the Vedic Age moved from a pastoral tribal society to settled agriculture, stronger kingship and a rigid varna order.',
+    related: ['mauryan-gupta', 'temple-architecture', 'features-of-society'],
+  },
+  {
+    id: 'mauryan-gupta', at: ['history', 'ancient-india', 'empires'],
+    title: 'From the Mahajanapadas to the Mauryas and Guptas',
+    description: 'The rise of states, new religions, the Mauryan empire and Ashoka’s dhamma, and the Gupta age.',
+    objectives: ['Explain the rise of Mahajanapadas and Magadha', 'Describe Buddhism and Jainism', 'Compare the Mauryan and Gupta empires'],
+    segments: [
+      ['Mahajanapadas and new religions', 'By the sixth century BCE, sixteen Mahajanapadas had emerged, with Magadha becoming dominant due to fertile land, iron resources and strategic location. Buddhism (Gautama Buddha) and Jainism (Vardhamana Mahavira) challenged ritualism and emphasised ethical conduct, non-violence and liberation.', ['Sixteen Mahajanapadas', 'Rise of Magadha', 'Buddhism: Four Noble Truths, Eightfold Path', 'Jainism: non-violence and the three jewels'], 'Small kingdoms grew into bigger states, and new teachers offered paths to a good life without costly rituals.', 'The Buddha gave his first sermon at Sarnath, near Varanasi.', 'Prelims tests Buddhist councils and Jain concepts frequently.'],
+      ['The Mauryan empire and Ashoka', 'Chandragupta Maurya founded the empire around 321 BCE with Kautilya’s guidance; the Arthashastra describes statecraft. Ashoka, after the Kalinga war, promoted dhamma — tolerance, respect for elders and non-violence — through rock and pillar edicts written mostly in Prakrit in the Brahmi script.', ['Chandragupta Maurya founded the empire', 'Arthashastra on statecraft', 'Ashoka’s dhamma after Kalinga', 'Edicts in Brahmi script'], 'The Mauryas ruled most of India; Ashoka, after a bloody war, tried to rule through moral principles.', 'The Lion Capital of Ashoka at Sarnath is India’s national emblem.', 'Ashoka’s dhamma is a common link question with ethics and governance.'],
+      ['The Gupta age', 'The Guptas (from about 320 CE) presided over achievements in science, literature and art: Aryabhata in mathematics and astronomy, Kalidasa in Sanskrit literature, and the beginnings of structural temples. Land grants to Brahmins and officials increased, which some historians link to feudal tendencies.', ['Gupta empire from c. 320 CE', 'Aryabhata and Kalidasa', 'Early structural temples', 'Land grants and decentralisation'], 'The Gupta period is remembered for great poetry, mathematics and art.', 'The Dashavatara temple at Deogarh is an early example of Gupta temple architecture.', 'Avoid calling it simply a "golden age"; mention debates about social inequality and land grants.'],
+    ],
+    terms: [['Mahajanapada', 'Large territorial state of early historic India'], ['Dhamma', 'Ashoka’s moral code of conduct'], ['Agrahara', 'Land granted to Brahmins']],
+    facts: ['Ashoka’s edicts were mostly in Brahmi script', 'Aryabhata wrote the Aryabhatiya', 'Magadha’s first capital was Rajagriha'],
+    dates: [['c. 321 BCE', 'Mauryan empire founded'], ['c. 261 BCE', 'Kalinga war'], ['c. 320 CE', 'Gupta era begins']],
+    examples: ['Sarnath Lion Capital', 'Ajanta paintings (in part Gupta-era)'],
+    quiz: [
+      ['Ashoka adopted the policy of dhamma after the conquest of:', ['Magadha', 'Kalinga', 'Avanti', 'Gandhara'], 1, 'The Kalinga war led to his change of policy.'],
+      ['The Arthashastra is attributed to:', ['Megasthenes', 'Kautilya', 'Kalidasa', 'Banabhatta'], 1, 'Kautilya, also known as Chanakya.'],
+      ['Who wrote the Aryabhatiya?', ['Varahamihira', 'Brahmagupta', 'Aryabhata', 'Bhaskara'], 2, 'Aryabhata wrote it in the Gupta period.'],
+    ],
+    compare: ['Two empires', ['Mauryas', 'Guptas'], [['Administration', 'Highly centralised', 'More decentralised, with feudatories'], ['Religion', 'Ashoka promoted Buddhism and dhamma', 'Patronage of Brahmanical traditions'], ['Legacy', 'Edicts, stupas, pillars', 'Literature, science, temples']]],
+    faqs: [[['buddhism', 'jainism', 'difference'], 'How do Buddhism and Jainism differ?', 'Both rejected Vedic ritualism and stressed non-violence. Jainism emphasises extreme asceticism and the soul in all beings, while Buddhism follows the Middle Path and denies a permanent soul.'], [['golden age', 'gupta'], 'Was the Gupta period a golden age?', 'It saw great cultural achievement, but the term is debated because of increasing caste rigidity, land grants that weakened central power, and the status of women.']],
+    recap: 'The rise of Magadha, the spread of Buddhism and Jainism, the centralised Mauryan empire with Ashoka’s dhamma, and the culturally rich Gupta age shaped ancient India.',
+    related: ['harappan-vedic', 'temple-architecture', 'indian-literature'],
+  },
+  {
+    id: 'delhi-sultanate-vijayanagara', at: ['history', 'medieval-india', 'sultanate-regional'],
+    title: 'The Delhi Sultanate and Regional Kingdoms',
+    description: 'The Delhi Sultanate, the Cholas, Vijayanagara and the Bhakti and Sufi movements.',
+    objectives: ['Describe the administration of the Delhi Sultanate', 'Explain the contribution of the Cholas and Vijayanagara', 'Analyse the Bhakti and Sufi movements'],
+    segments: [
+      ['The Delhi Sultanate', 'Between 1206 and 1526, five dynasties ruled from Delhi: Mamluk, Khalji, Tughlaq, Sayyid and Lodi. The iqta system assigned revenue from lands to officers. Alauddin Khalji introduced market controls, and Muhammad bin Tughlaq experimented with token currency and shifting the capital.', ['Five dynasties, 1206–1526', 'Iqta system of revenue assignment', 'Alauddin Khalji’s market reforms', 'Muhammad bin Tughlaq’s experiments'], 'The Sultans ruled north India for over 300 years and set up new systems of tax collection.', 'The Qutub Minar, started by Qutbuddin Aibak, is a landmark of the Sultanate period.', 'Prelims asks about reforms associated with particular rulers.'],
+      ['Cholas and Vijayanagara', 'The Cholas (9th–13th centuries) had a strong navy that reached South-East Asia and a system of village self-government documented in the Uttaramerur inscriptions. The Vijayanagara empire (1336–1565) built Hampi, patronised Telugu and Kannada literature, and used the nayaka system; it declined after the Battle of Talikota.', ['Chola naval expeditions', 'Village assemblies (Uttaramerur)', 'Vijayanagara capital at Hampi', 'Battle of Talikota, 1565'], 'In the south, powerful kingdoms built magnificent temples and governed villages through local councils.', 'Krishnadevaraya of Vijayanagara wrote the Telugu work Amuktamalyada.', 'Link Chola local governance with Panchayati Raj in Mains.'],
+      ['Bhakti and Sufi movements', 'Bhakti saints such as the Alvars and Nayanars, Kabir, Guru Nanak, Mirabai and Chaitanya emphasised personal devotion and criticised caste and ritual. Sufi orders such as the Chishti and Suhrawardi spread a message of love and service. Both movements fostered cultural synthesis and regional languages.', ['Personal devotion over ritual', 'Critique of caste', 'Chishti and Suhrawardi Sufi orders', 'Growth of regional languages'], 'These movements taught that anyone could reach God through love and devotion, regardless of caste or religion.', 'Kabir’s dohas criticise both Hindu and Muslim orthodoxy.', 'Mains asks about their role in social reform and composite culture.'],
+    ],
+    terms: [['Iqta', 'Revenue assignment to officers in return for service'], ['Nayaka', 'Military chiefs granted territory in Vijayanagara'], ['Silsila', 'Order or lineage in Sufism']],
+    facts: ['Delhi Sultanate lasted from 1206 to 1526', 'Battle of Talikota was fought in 1565', 'Uttaramerur inscriptions describe Chola village assemblies'],
+    dates: [['1206', 'Delhi Sultanate begins'], ['1336', 'Vijayanagara founded'], ['1526', 'First Battle of Panipat'], ['1565', 'Battle of Talikota']],
+    examples: ['Hampi', 'Qutub Minar', 'Brihadeshwara temple'],
+    quiz: [
+      ['Market control reforms are associated with:', ['Iltutmish', 'Alauddin Khalji', 'Firuz Shah Tughlaq', 'Sikandar Lodi'], 1, 'Alauddin Khalji regulated markets.'],
+      ['The Uttaramerur inscriptions relate to:', ['Mauryan taxes', 'Chola village assemblies', 'Mughal revenue', 'Vijayanagara forts'], 1, 'They describe Chola local self-government.'],
+      ['The Vijayanagara empire declined after the battle of:', ['Panipat', 'Talikota', 'Haldighati', 'Khanwa'], 1, 'Talikota in 1565.'],
+    ],
+    compare: ['Bhakti and Sufi', ['Bhakti', 'Sufi'], [['Roots', 'Hindu devotional traditions', 'Islamic mysticism'], ['Message', 'Devotion to a personal god', 'Love of God and service to humanity'], ['Social impact', 'Challenged caste', 'Fostered composite culture']]],
+    faqs: [[['tughlaq', 'token currency', 'capital'], 'Why did Muhammad bin Tughlaq’s experiments fail?', 'Token currency was easily forged, and shifting the capital to Daulatabad caused great hardship. Poor planning and execution, not just the ideas, caused failure.'], [['chola', 'navy'], 'Why were the Cholas notable at sea?', 'Rajendra Chola sent naval expeditions to Srivijaya in South-East Asia, protecting trade routes and extending influence across the Bay of Bengal.']],
+    recap: 'The Delhi Sultanate introduced new administrative systems, southern kingdoms like the Cholas and Vijayanagara built strong states and temples, and the Bhakti and Sufi movements promoted devotion and cultural synthesis.',
+    related: ['mughal-empire', 'indo-islamic-architecture', 'indian-literature'],
+  },
+  {
+    id: 'mughal-empire', at: ['history', 'medieval-india', 'mughals'],
+    title: 'The Mughal Empire',
+    description: 'The establishment, administration, culture and decline of the Mughal empire.',
+    objectives: ['Trace the establishment and expansion of the Mughals', 'Explain the mansabdari and zabt systems', 'Analyse the causes of Mughal decline'],
+    segments: [
+      ['Establishment and expansion', 'Babur founded the empire after the First Battle of Panipat (1526). Humayun lost it to Sher Shah Suri, whose reforms included the rupiya coin and roads, before regaining it. Akbar expanded and consolidated the empire through conquest, alliances with Rajputs and a policy of sulh-i-kul (universal peace).', ['Babur: Panipat, 1526', 'Sher Shah Suri’s reforms', 'Akbar’s consolidation', 'Sulh-i-kul: tolerance and peace'], 'The Mughals came from Central Asia and built one of the largest empires in Indian history.', 'Sher Shah’s road from Bengal to the north-west was a predecessor of the Grand Trunk Road.', 'Prelims tests key battles and reforms.'],
+      ['Administration and culture', 'Akbar’s mansabdari system ranked officials by zat (personal rank) and sawar (cavalry). Todar Mal’s zabt system assessed land revenue based on measurement and average produce. Mughal art and architecture flourished: miniature painting, the Taj Mahal, Fatehpur Sikri and the Red Fort.', ['Mansabdari: zat and sawar', 'Zabt land revenue system', 'Miniature painting', 'Taj Mahal and Fatehpur Sikri'], 'The Mughals had a ranking system for officers and a fair way of measuring land taxes, and built some of the world’s most famous buildings.', 'Akbar’s court hosted discussions among scholars of many faiths at the Ibadat Khana.', 'Link Mughal culture to the Indo-Islamic architecture lesson.'],
+      ['Decline', 'After Aurangzeb’s death in 1707, the empire declined due to costly Deccan wars, the jagirdari crisis, revolts by Marathas, Sikhs and Jats, weak successors and Nadir Shah’s invasion in 1739. Regional states such as Hyderabad, Awadh and Bengal emerged.', ['Aurangzeb’s Deccan wars', 'Jagirdari crisis', 'Regional revolts and states', 'Nadir Shah’s invasion, 1739'], 'The empire grew too big and expensive to control, and regional powers broke away.', 'Nadir Shah carried away the Peacock Throne and the Koh-i-Noor in 1739.', 'Mains asks whether decline was due to individual rulers or structural factors.'],
+    ],
+    terms: [['Mansabdar', 'Office-holder with a rank in the Mughal service'], ['Zabt', 'Revenue system based on land measurement'], ['Jagir', 'Assignment of land revenue to mansabdars']],
+    facts: ['First Battle of Panipat in 1526', 'Aurangzeb died in 1707', 'Nadir Shah invaded in 1739'],
+    dates: [['1526', 'First Battle of Panipat'], ['1556', 'Second Battle of Panipat; Akbar’s accession'], ['1707', 'Death of Aurangzeb'], ['1739', 'Nadir Shah’s invasion']],
+    examples: ['Taj Mahal', 'Fatehpur Sikri', 'Ain-i-Akbari'],
+    quiz: [
+      ['The zabt revenue system is associated with:', ['Sher Shah', 'Todar Mal', 'Birbal', 'Abul Fazl'], 1, 'Raja Todar Mal developed it under Akbar.'],
+      ['The mansabdari ranks were zat and:', ['iqta', 'sawar', 'jagir', 'khalisa'], 1, 'Zat was personal rank; sawar the cavalry rank.'],
+      ['Who invaded India in 1739 and took the Peacock Throne?', ['Ahmad Shah Abdali', 'Nadir Shah', 'Timur', 'Babur'], 1, 'Nadir Shah of Persia.'],
+    ],
+    compare: ['Two rulers', ['Akbar', 'Aurangzeb'], [['Religious policy', 'Sulh-i-kul, tolerance', 'More orthodox; reimposed jizya'], ['Expansion', 'North India and parts of the Deccan', 'Prolonged Deccan wars'], ['Legacy', 'Consolidation', 'Overstretched empire']]],
+    faqs: [[['decline', 'aurangzeb', 'responsible'], 'Was Aurangzeb responsible for Mughal decline?', 'His policies, especially the Deccan wars and religious measures, contributed, but historians also emphasise structural problems such as the jagirdari crisis, regional assertion and weak successors.'], [['sulh', 'din-i-ilahi'], 'What is the difference between sulh-i-kul and Din-i-Ilahi?', 'Sulh-i-kul was a policy of universal peace and tolerance in governance. Din-i-Ilahi was a small spiritual order of Akbar’s close followers, not a new state religion.']],
+    recap: 'The Mughals, founded by Babur and consolidated by Akbar, built a centralised administration and rich culture before declining after Aurangzeb due to wars, revenue crises and regional revolts.',
+    related: ['delhi-sultanate-vijayanagara', 'indo-islamic-architecture', 'british-expansion-1757-1857'],
+  },
+];
+
+export const historyEarlyLessons = L.map(expand);

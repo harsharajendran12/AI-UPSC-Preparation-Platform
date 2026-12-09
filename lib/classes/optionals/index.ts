@@ -1,0 +1,15 @@
+/**
+ * Optional subjects that have classes. A subject is added here only when every unit of
+ * both its papers has at least one lesson (syllabus.ts enforces this).
+ */
+import type { OptionalModule } from './define';
+import { agriculture } from './agriculture';
+import { animalHusbandry } from './animal-husbandry';
+import { anthropology } from './anthropology';
+import { botany } from './botany';
+import { chemistry } from './chemistry';
+import { civilEngineering } from './civil-engineering';
+import { commerce } from './commerce';
+import { economics } from './economics';
+
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics];

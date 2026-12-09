@@ -5,7 +5,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { Icon } from './icons';
 import { CommandPalette } from './command-palette';
 import { ProgressRing } from './ui';
-import { moduleGroups, modules } from '@/lib/modules';
+import { moduleGroups, moduleHref, modules } from '@/lib/modules';
 import { notifications, student } from '@/lib/demo-data';
 
 const isActive = (pathname: string, href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href));
@@ -27,8 +27,11 @@ export function AppShell({ children }: { children: ReactNode }) {
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const current = pathname === '/' ? 'Dashboard' : pathname === '/settings' ? 'Settings' : modules.find(m => pathname.includes(m.slug))?.title ?? 'Sutra';
-  const currentGroup = modules.find(m => pathname.includes(m.slug))?.group;
+  const currentModule = modules.find(m => pathname === moduleHref(m) || pathname.startsWith(`${moduleHref(m)}/`));
+  const current = pathname === '/' ? 'Dashboard' : pathname === '/settings' ? 'Settings' : currentModule?.title ?? 'Sutra';
+  const currentGroup = currentModule?.group;
+  // Lesson players and live teaching are immersive: they keep their own controls at the bottom on mobile.
+  const immersive = /^\/classes\/lesson\/[^/]+\/(learn|teach)/.test(pathname);
 
   return (
     <div className="min-h-screen">
@@ -71,10 +74,10 @@ export function AppShell({ children }: { children: ReactNode }) {
           </div>
         </header>
 
-        <main className="pb-24 lg:pb-0">{children}</main>
+        <main className={immersive ? 'pb-0' : 'pb-24 lg:pb-0'}>{children}</main>
       </div>
 
-      <MobileTabs pathname={pathname} />
+      {!immersive && <MobileTabs pathname={pathname} />}
       <CommandPalette open={palette} onClose={() => setPalette(false)} />
     </div>
   );
@@ -109,7 +112,7 @@ function Sidebar({ pathname, open, onClose }: { pathname: string; open: boolean;
           <div key={group} className="mt-5">
             <div className="mb-1.5 px-3 text-[10px] font-semibold uppercase tracking-[.18em] text-white/35">{group}</div>
             {modules.filter(m => m.group === group).map(m => (
-              <NavLink key={m.slug} href={`/modules/${m.slug}`} label={m.nav} icon={m.icon} active={isActive(pathname, `/modules/${m.slug}`)} badge={m.slug === 'revision' ? '12' : undefined} />
+              <NavLink key={m.slug} href={moduleHref(m)} label={m.nav} icon={m.icon} active={isActive(pathname, moduleHref(m))} badge={m.slug === 'revision' ? '12' : undefined} />
             ))}
           </div>
         ))}
@@ -209,7 +212,7 @@ function Notifications() {
 function MobileTabs({ pathname }: { pathname: string }) {
   const tabs = [
     { label: 'Home', href: '/', icon: 'dashboard' },
-    { label: 'Classes', href: '/modules/ai-classes', icon: 'book' },
+    { label: 'Classes', href: '/classes', icon: 'book' },
     { label: 'Tutor', href: '/modules/ai-tutor', icon: 'spark' },
     { label: 'Prelims', href: '/modules/prelims', icon: 'target' },
     { label: 'Revise', href: '/modules/revision', icon: 'repeat' },

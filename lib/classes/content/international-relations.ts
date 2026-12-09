@@ -1,0 +1,103 @@
+// International Relations (GS II). Draft teaching content: review against standard sources before release.
+import { expand, type CompactLesson } from './compact';
+
+const L: CompactLesson[] = [
+  {
+    id: 'india-neighbourhood-relations', at: ['international-relations', 'india-and-neighbours', 'neighbourhood'],
+    title: 'India and its Neighbourhood',
+    description: 'The principles and challenges of India’s relations with its neighbours, from the Neighbourhood First policy to border and water issues.',
+    objectives: ['Explain the Neighbourhood First policy', 'Analyse relations with key neighbours', 'Identify recurring issues: borders, water, trade and connectivity'],
+    segments: [
+      ['Neighbourhood First', 'India’s Neighbourhood First policy prioritises relations with South Asian neighbours through connectivity, trade, development assistance and people-to-people ties. It is complemented by the Act East policy for South-East Asia and the SAGAR vision (Security and Growth for All in the Region) for the Indian Ocean.', ['Priority to South Asian neighbours', 'Connectivity, trade and development aid', 'Act East policy', 'SAGAR for the Indian Ocean'], 'India tries to be a good, helpful neighbour, because peace and growth nearby support India’s own security and prosperity.', 'India has funded projects such as roads, power links and housing in neighbouring countries.', 'Use these policy frames to structure Mains answers on any neighbour.'],
+      ['Key relationships', 'Relations with Pakistan are shaped by terrorism and Kashmir; with China by the boundary dispute, trade imbalance and strategic competition; with Nepal and Bhutan by open borders and hydropower; with Bangladesh by land and maritime settlements and connectivity; with Sri Lanka and Maldives by maritime security and the Indian Ocean; and with Afghanistan and Myanmar by security and development.', ['Pakistan: terrorism and Kashmir', 'China: boundary, trade, competition', 'Nepal and Bhutan: open borders, hydropower', 'Bangladesh: Land Boundary Agreement 2015'], 'Each neighbour has a different relationship with India, shaped by history, geography and shared interests.', 'The 2015 Land Boundary Agreement with Bangladesh exchanged enclaves and settled a long-standing border issue.', 'Give one positive development and one challenge for each neighbour.'],
+      ['Recurring issues', 'Common issues include unsettled borders, sharing of river waters (such as the Indus Waters Treaty and Teesta), cross-border terrorism and migration, China’s growing presence through infrastructure finance, and the weakness of SAARC. India has turned to BIMSTEC and sub-regional groupings such as BBIN.', ['Borders and river waters', 'Terrorism and migration', 'China’s infrastructure presence', 'BIMSTEC and BBIN over SAARC'], 'Rivers, borders and security are the usual sources of friction, and regional groups are used to build cooperation.', 'The Indus Waters Treaty (1960), brokered by the World Bank, allocates the eastern rivers to India and the western rivers mainly to Pakistan.', 'Link issues with India’s security and economic interests in Mains.'],
+    ],
+    terms: [['Neighbourhood First', 'Policy prioritising South Asian neighbours'], ['SAGAR', 'Security and Growth for All in the Region'], ['BBIN', 'Bangladesh, Bhutan, India, Nepal sub-regional initiative']],
+    facts: ['Indus Waters Treaty signed in 1960', 'India–Bangladesh Land Boundary Agreement implemented in 2015', 'BIMSTEC links South and South-East Asia'],
+    dates: [['1960', 'Indus Waters Treaty'], ['1950', 'India–Nepal Treaty of Peace and Friendship'], ['2015', 'Land Boundary Agreement with Bangladesh']],
+    examples: ['Chabahar port', 'India–Nepal power trade', 'Kaladan multimodal project'],
+    quiz: [
+      ['The Indus Waters Treaty was brokered by:', ['United Nations', 'World Bank', 'IMF', 'Commonwealth'], 1, 'The World Bank brokered and is a signatory to the treaty.'],
+      ['SAGAR stands for:', ['South Asian Growth and Regional cooperation', 'Security and Growth for All in the Region', 'Strategic Alliance for Global Regions', 'Sea and Air Gateway Agreement'], 1, 'It is India’s Indian Ocean vision.'],
+      ['The Land Boundary Agreement of 2015 was signed with:', ['Nepal', 'Bangladesh', 'Myanmar', 'Bhutan'], 1, 'It settled enclaves with Bangladesh.'],
+    ],
+    compare: ['Two regional groupings', ['SAARC', 'BIMSTEC'], [['Members', 'Eight South Asian countries', 'Seven countries around the Bay of Bengal'], ['Includes Pakistan', 'Yes', 'No'], ['Status', 'Largely stalled', 'More active cooperation']]],
+    faqs: [[['china', 'border', 'lac'], 'What is the India–China boundary dispute about?', 'The boundary is not demarcated along the Line of Actual Control, with disputes in the western, middle and eastern sectors. Both countries use agreements and talks to manage tensions, but clashes have occurred.'], [['saarc', 'stalled'], 'Why has SAARC stalled?', 'India–Pakistan tensions, especially over terrorism, have stalled summits. India has given more attention to BIMSTEC and sub-regional cooperation.']],
+    recap: 'India’s neighbourhood policy combines Neighbourhood First, Act East and SAGAR, balancing cooperation in connectivity, trade and energy with recurring issues over borders, waters, terrorism and China’s presence.',
+    related: ['bilateral-regional-global-groupings', 'border-management-organised-crime', 'external-state-non-state-actors'],
+  },
+  {
+    id: 'bilateral-regional-global-groupings', at: ['international-relations', 'india-and-neighbours', 'groupings-agreements'],
+    title: 'Bilateral, Regional and Global Groupings',
+    description: 'India’s participation in groupings and agreements such as the Quad, BRICS, SCO, G20 and trade arrangements, and how they affect India’s interests.',
+    objectives: ['Identify major groupings India belongs to', 'Explain India’s multi-alignment approach', 'Evaluate agreements affecting India’s interests'],
+    segments: [
+      ['Strategic autonomy and multi-alignment', 'India pursues strategic autonomy: it engages with many partners according to its interests rather than joining a single bloc. This allows India to be part of the Quad with the US, Japan and Australia, and of BRICS and the SCO with Russia and China.', ['Strategic autonomy', 'Multi-alignment rather than alliances', 'Engagement with rival blocs', 'Interests drive partnerships'], 'India chooses friends issue by issue, so it can work with very different countries at the same time.', 'India buys defence equipment from Russia while deepening technology cooperation with the US.', 'Use "strategic autonomy" as the anchor for questions on India’s foreign policy choices.'],
+      ['Major groupings', 'Key groupings include the Quad (maritime security and technology), BRICS (emerging economies; expanded in 2024), the SCO (security in Eurasia), the G20 (global economic governance; India held the presidency in 2023) and IBSA. Regional groupings include BIMSTEC, the Indian Ocean Rim Association and ASEAN-led forums.', ['Quad: India, US, Japan, Australia', 'BRICS and SCO', 'G20 (India’s presidency, 2023)', 'IORA, BIMSTEC, ASEAN-led forums'], 'These are clubs of countries that meet to cooperate on security, trade or development.', 'During its G20 presidency, India supported the African Union’s admission as a permanent member.', 'Note India’s specific contributions to each grouping.'],
+      ['Agreements affecting India’s interests', 'Trade and strategic agreements shape India’s economy and security: free trade agreements with the UAE and Australia, India’s decision not to join RCEP, the civil nuclear agreement with the US, and defence logistics agreements. Global agreements on climate, trade and technology also affect India’s development choices.', ['FTAs with UAE and Australia', 'India stayed out of RCEP (2019)', 'India–US civil nuclear agreement', 'Defence foundational agreements'], 'Agreements can open markets or provide security, but India weighs them against risks such as cheap imports hurting local industries.', 'India withdrew from RCEP negotiations citing concerns about trade deficits, especially with China.', 'For "effect on India’s interests", discuss gains and costs together.'],
+    ],
+    terms: [['Strategic autonomy', 'Freedom to make foreign policy choices without bloc commitments'], ['Quad', 'Quadrilateral Security Dialogue'], ['RCEP', 'Regional Comprehensive Economic Partnership']],
+    facts: ['India held the G20 presidency in 2023', 'India did not join RCEP', 'BRICS expanded its membership in 2024'],
+    dates: [['2008', 'India–US civil nuclear agreement operationalised'], ['2019', 'India stays out of RCEP'], ['2023', 'India’s G20 presidency']],
+    examples: ['Quad vaccine initiative', 'India–UAE CEPA'],
+    quiz: [
+      ['Which grouping includes India, the US, Japan and Australia?', ['BRICS', 'SCO', 'Quad', 'IBSA'], 2, 'These four make up the Quad.'],
+      ['India declined to join which trade agreement in 2019?', ['CPTPP', 'RCEP', 'SAFTA', 'APTA'], 1, 'India stayed out of RCEP.'],
+      ['Which body was admitted as a permanent G20 member during India’s presidency?', ['ASEAN', 'African Union', 'European Union', 'SCO'], 1, 'The African Union joined in 2023.'],
+    ],
+    compare: ['Two groupings', ['Quad', 'SCO'], [['Members include', 'US, Japan, Australia', 'China, Russia, Central Asian states'], ['Focus', 'Indo-Pacific, maritime, technology', 'Eurasian security and connectivity'], ['India’s interest', 'Balance in the Indo-Pacific', 'Central Asia and counter-terrorism']]],
+    faqs: [[['quad', 'alliance', 'military'], 'Is the Quad a military alliance?', 'No. It has no mutual defence commitment; it focuses on maritime security, technology, health and infrastructure, though members do conduct joint naval exercises.'], [['rcep', 'why not'], 'Why did India not join RCEP?', 'India feared a surge of imports, especially from China, hurting farmers and manufacturers, and saw inadequate safeguards in the agreement.']],
+    recap: 'Guided by strategic autonomy, India participates in diverse groupings — Quad, BRICS, SCO, G20 — and weighs agreements such as FTAs and RCEP against its economic and security interests.',
+    related: ['india-neighbourhood-relations', 'international-institutions', 'developed-developing-policies-diaspora'],
+  },
+  {
+    id: 'developed-developing-policies-diaspora', at: ['international-relations', 'global-order', 'policies-diaspora'],
+    title: 'Global Policies, Politics and the Indian Diaspora',
+    description: 'How policies and politics of other countries affect India’s interests, and the role of the Indian diaspora.',
+    objectives: ['Analyse how other countries’ policies affect India', 'Describe the size and role of the Indian diaspora', 'Explain government engagement with the diaspora'],
+    segments: [
+      ['Policies of other countries and India', 'Decisions by developed and developing countries affect India: US visa and immigration rules affect Indian professionals, tariffs and sanctions affect trade and energy imports, carbon border taxes affect exporters, and conflicts in West Asia affect oil prices and Indian workers abroad.', ['Visa and immigration policies', 'Tariffs, sanctions and trade rules', 'Carbon border adjustment mechanisms', 'Conflicts affecting energy and workers'], 'What other countries decide — about visas, trade or war — can directly affect jobs, prices and safety for Indians.', 'The European Union’s carbon border adjustment mechanism may raise costs for Indian steel and aluminium exports.', 'In Mains, explain the mechanism by which a foreign policy affects India.'],
+      ['The Indian diaspora', 'India has one of the largest diasporas in the world, including non-resident Indians and persons of Indian origin. The diaspora sends large remittances — India is the world’s largest recipient — contributes to knowledge and investment, and influences host-country politics.', ['Among the world’s largest diasporas', 'India is the largest recipient of remittances', 'Knowledge, investment and soft power', 'Political influence in host countries'], 'Indians living abroad send money home, share skills and help build ties between India and other countries.', 'The Gulf countries host millions of Indian workers whose remittances support families in states such as Kerala.', 'Use the diaspora as a soft power asset in Mains answers.'],
+      ['Engaging the diaspora', 'India engages its diaspora through the Pravasi Bharatiya Divas (held on 9 January, marking Gandhi’s return from South Africa in 1915), the Overseas Citizenship of India scheme, evacuation operations during crises, and welfare support through the Indian Community Welfare Fund. Concerns include the protection of low-skilled migrant workers.', ['Pravasi Bharatiya Divas on 9 January', 'Overseas Citizenship of India', 'Evacuation operations', 'Protection of migrant workers'], 'India keeps in touch with its people abroad and helps them in emergencies.', 'Operation Ganga evacuated Indian students from Ukraine in 2022.', 'Mention both opportunities and protection challenges.'],
+    ],
+    terms: [['Diaspora', 'People of Indian origin living outside India'], ['NRI', 'Non-resident Indian citizen living abroad'], ['OCI', 'Overseas Citizenship of India, a lifelong visa status for persons of Indian origin']],
+    facts: ['India is the largest recipient of remittances', 'Pravasi Bharatiya Divas is on 9 January', 'OCI is not dual citizenship'],
+    dates: [['1915', 'Gandhi returns from South Africa (9 January)'], ['2003', 'First Pravasi Bharatiya Divas']],
+    examples: ['Operation Ganga (2022)', 'Gulf remittances to Kerala'],
+    quiz: [
+      ['Pravasi Bharatiya Divas commemorates:', ['Independence of India', 'Gandhi’s return from South Africa', 'Formation of the UN', 'First NRI elected abroad'], 1, 'It marks 9 January 1915.'],
+      ['OCI status provides:', ['Dual citizenship', 'A lifelong visa and certain rights', 'Voting rights', 'Government jobs'], 1, 'OCI is a lifelong visa status, not citizenship.'],
+      ['Which country is the largest recipient of remittances?', ['China', 'Mexico', 'India', 'Philippines'], 2, 'India receives the largest remittances.'],
+    ],
+    compare: ['Two diaspora categories', ['NRI', 'OCI cardholder'], [['Citizenship', 'Indian citizen', 'Foreign citizen of Indian origin'], ['Voting', 'Can vote (with registration)', 'Cannot vote'], ['Visa needs', 'None', 'Lifelong multiple-entry visa']]],
+    faqs: [[['remittance', 'importance'], 'Why do remittances matter?', 'They support household consumption, education and health, strengthen foreign exchange reserves, and provide stable flows even during downturns.'], [['brain drain', 'gain'], 'Is emigration a brain drain?', 'It can reduce skilled labour at home, but brings remittances, networks and returning talent — often called "brain gain" or "brain circulation".']],
+    recap: 'Other countries’ policies on visas, trade, climate and security directly affect India, while the large Indian diaspora contributes remittances, knowledge and soft power and is engaged through OCI, Pravasi Bharatiya Divas and welfare support.',
+    related: ['bilateral-regional-global-groupings', 'international-institutions', 'globalisation-indian-society'],
+  },
+  {
+    id: 'international-institutions', at: ['international-relations', 'global-order', 'international-institutions'],
+    title: 'International Institutions and Agencies',
+    description: 'The structure and mandate of the United Nations, Bretton Woods institutions and the WTO, and India’s demand for reform.',
+    objectives: ['Describe the structure of the United Nations system', 'Explain the roles of the IMF, World Bank and WTO', 'Analyse India’s demands for reform of global institutions'],
+    segments: [
+      ['The United Nations', 'The UN has six principal organs: the General Assembly, Security Council, Economic and Social Council, Trusteeship Council, International Court of Justice and Secretariat. The Security Council has five permanent members with veto power and ten non-permanent members elected for two years.', ['Six principal organs', 'Security Council: P5 with veto + 10 elected', 'International Court of Justice at The Hague', 'Specialised agencies such as WHO and UNESCO'], 'The UN is where countries meet to keep peace and work together; the Security Council handles threats to peace.', 'India is one of the largest contributors of troops to UN peacekeeping missions.', 'Prelims asks about organs and agencies; Mains about reform.'],
+      ['Bretton Woods institutions and the WTO', 'The IMF promotes monetary cooperation and lends to countries facing balance-of-payments crises; the World Bank finances development projects. The WTO, established in 1995, administers trade rules and settles disputes, though its Appellate Body has been non-functional since 2019.', ['IMF: balance-of-payments support', 'World Bank: development finance', 'WTO (1995): trade rules and disputes', 'Appellate Body stalled since 2019'], 'The IMF is like an emergency lender, the World Bank a development bank, and the WTO the referee for world trade.', 'India received IMF support during the 1991 balance-of-payments crisis.', 'Know India’s positions at the WTO on food security and public stockholding.'],
+      ['Reform of global institutions', 'India argues that global institutions reflect the world of 1945, not today’s. It seeks permanent membership of the Security Council (as part of the G4 with Brazil, Germany and Japan), greater voting share for developing countries in the IMF and World Bank, and reform of the WTO dispute settlement system.', ['UNSC reform and the G4', 'Quota reform in the IMF', 'WTO dispute settlement reform', 'Representation of the Global South'], 'India believes global institutions should reflect today’s world, where developing countries play a bigger role.', 'The G4 nations support each other’s bids for permanent seats in the Security Council.', 'Link reform demands with India’s Global South leadership.'],
+    ],
+    terms: [['Veto', 'Power of a permanent member to block a Security Council resolution'], ['G4', 'Brazil, Germany, India and Japan, seeking permanent UNSC seats'], ['Public stockholding', 'Government purchase and storage of food for security']],
+    facts: ['UNSC has 5 permanent and 10 non-permanent members', 'WTO established in 1995', 'The ICJ sits at The Hague'],
+    dates: [['1945', 'United Nations founded'], ['1944', 'Bretton Woods conference'], ['1995', 'WTO established']],
+    examples: ['UN peacekeeping', 'IMF support in 1991'],
+    quiz: [
+      ['How many non-permanent members does the UN Security Council have?', ['5', '10', '15', '20'], 1, 'There are ten elected non-permanent members.'],
+      ['The WTO was established in:', ['1947', '1985', '1995', '2001'], 2, 'It replaced GATT in 1995.'],
+      ['Which countries make up the G4?', ['India, Brazil, Germany, Japan', 'India, China, Russia, Brazil', 'India, South Africa, Brazil, Japan', 'India, Germany, France, Italy'], 0, 'G4 members support each other’s bids for permanent seats.'],
+    ],
+    compare: ['Two Bretton Woods institutions', ['IMF', 'World Bank'], [['Main role', 'Macroeconomic stability, BoP support', 'Long-term development finance'], ['Lending', 'Short- to medium-term', 'Project and programme loans'], ['Voting', 'Quota-based', 'Shareholding-based']]],
+    faqs: [[['unsc', 'permanent seat', 'why india'], 'Why does India deserve a permanent UNSC seat?', 'India cites its population, economy, democratic credentials, peacekeeping contributions and role in the Global South. Opposition from some countries and the difficulty of Charter amendment are obstacles.'], [['wto', 'food security', 'peace clause'], 'What is India’s concern at the WTO on food security?', 'India wants a permanent solution allowing public stockholding for food security without breaching subsidy limits; an interim "peace clause" currently protects such programmes.']],
+    recap: 'The UN, IMF, World Bank and WTO structure global governance; India participates actively and seeks reform to reflect the rise of developing countries.',
+    related: ['bilateral-regional-global-groupings', 'climate-change-agreements', 'developed-developing-policies-diaspora'],
+  },
+];
+
+export const internationalRelationsLessons = L.map(expand);

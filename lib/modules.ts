@@ -17,6 +17,8 @@ export type Module = {
   stats: { label: string; value: string }[];
   progress: number;
   items: ModuleItem[];
+  /** Dedicated route for modules that have outgrown the generic module page. */
+  href?: string;
 };
 
 /** Tailwind classes per accent, written out in full so the compiler keeps them. */
@@ -31,7 +33,7 @@ export const accentStyles: Record<Accent, { soft: string; text: string; bar: str
 
 export const modules: Module[] = [
   {
-    slug: 'ai-classes', title: 'AI Classes', nav: 'Classes', group: 'Learn', icon: 'book', accent: 'brand',
+    slug: 'ai-classes', title: 'AI Classes', nav: 'Classes', group: 'Learn', icon: 'book', accent: 'brand', href: '/classes',
     description: 'Build strong foundations with clear, syllabus-aligned lessons that meet you where you are.',
     eyebrow: 'Learn with clarity', action: 'Explore classes', progress: 42,
     stats: [{ label: 'Lessons', value: '214' }, { label: 'Completed', value: '68' }, { label: 'Hours', value: '41' }],
@@ -134,3 +136,5 @@ export const modules: Module[] = [
 export const moduleGroups: ModuleGroup[] = ['Learn', 'Practise', 'Grow'];
 
 export const getModule = (slug: string) => modules.find(m => m.slug === slug);
+
+export const moduleHref = (m: Module) => m.href ?? `/modules/${m.slug}`;

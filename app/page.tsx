@@ -4,7 +4,7 @@ import { AnimatedNumber } from '@/components/animated-number';
 import { Hero, TodayPlan, TutorCard } from '@/components/dashboard-widgets';
 import { ProgressBar, ProgressRing, SectionHeader, stagger } from '@/components/ui';
 import { affairs, kpis, subjects, weeklyHours } from '@/lib/demo-data';
-import { accentStyles, modules } from '@/lib/modules';
+import { accentStyles, moduleHref, modules } from '@/lib/modules';
 
 export default function Dashboard() {
   return (
@@ -125,7 +125,7 @@ export default function Dashboard() {
             ].map(x => {
               const a = accentStyles[modules.find(m => m.slug === x.slug)!.accent];
               return (
-                <Link key={x.name} href={`/modules/${x.slug}`} className="group rounded-xl border border-line p-4 transition duration-300 hover:-translate-y-0.5 hover:border-transparent hover:shadow-lift">
+                <Link key={x.name} href={moduleHref(modules.find(m => m.slug === x.slug)!)} className="group rounded-xl border border-line p-4 transition duration-300 hover:-translate-y-0.5 hover:border-transparent hover:shadow-lift">
                   <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${a.soft} ${a.text} transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6`}><Icon name={x.icon} size={19} /></span>
                   <span className="mt-3 block text-[14px] font-semibold text-ink">{x.name}</span>
                   <span className="mt-0.5 block text-[12px] text-muted">{x.meta}</span>
@@ -149,7 +149,7 @@ export default function Dashboard() {
           {modules.map((m, i) => {
             const a = accentStyles[m.accent];
             return (
-              <Link key={m.slug} href={`/modules/${m.slug}`} className="card card-hover group relative animate-fade-up overflow-hidden p-5" style={stagger(i, 50, 560)}>
+              <Link key={m.slug} href={moduleHref(m)} className="card card-hover group relative animate-fade-up overflow-hidden p-5" style={stagger(i, 50, 560)}>
                 <div className={`absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-gradient-to-r ${a.gradient} transition-transform duration-500 group-hover:scale-x-100`} />
                 <div className="flex items-start justify-between">
                   <span className={`flex h-11 w-11 items-center justify-center rounded-xl ${a.soft} ${a.text} transition-transform duration-300 group-hover:scale-110`}><Icon name={m.icon} size={20} /></span>

@@ -2,13 +2,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Icon } from './icons';
-import { accentStyles, modules } from '@/lib/modules';
+import { accentStyles, moduleHref, modules } from '@/lib/modules';
 
 type Entry = { label: string; hint: string; href: string; icon: string; soft: string; text: string };
 
 const entries: Entry[] = [
   { label: 'Dashboard', hint: 'Overview', href: '/', icon: 'dashboard', soft: 'bg-brand-50', text: 'text-brand' },
-  ...modules.map(m => ({ label: m.title, hint: m.group, href: `/modules/${m.slug}`, icon: m.icon, soft: accentStyles[m.accent].soft, text: accentStyles[m.accent].text })),
+  ...modules.map(m => ({ label: m.title, hint: m.group, href: moduleHref(m), icon: m.icon, soft: accentStyles[m.accent].soft, text: accentStyles[m.accent].text })),
   { label: 'Settings', hint: 'Account', href: '/settings', icon: 'settings', soft: 'bg-[#f1efe9]', text: 'text-muted' },
 ];
 

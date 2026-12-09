@@ -39,7 +39,7 @@ export function Hero() {
             You’re 68% through today’s goal. One lesson and a short practice set will get you there.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/modules/ai-classes" className="inline-flex h-11 items-center gap-2 rounded-xl bg-white px-5 text-[13.5px] font-semibold text-night shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl">
+            <Link href="/classes" className="inline-flex h-11 items-center gap-2 rounded-xl bg-white px-5 text-[13.5px] font-semibold text-night shadow-lg transition hover:-translate-y-0.5 hover:shadow-xl">
               <Icon name="play" size={15} className="fill-current" /> Continue lesson
             </Link>
             <Link href="/modules/prelims" className="inline-flex h-11 items-center gap-2 rounded-xl border border-white/20 bg-white/5 px-5 text-[13.5px] font-semibold text-white backdrop-blur transition hover:-translate-y-0.5 hover:bg-white/10">

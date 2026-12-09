@@ -1,12 +1,12 @@
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { Icon } from '@/components/icons';
 import { ModuleActions } from '@/components/module-actions';
 import { DemoBadge, ProgressRing, stagger } from '@/components/ui';
-import { accentStyles, getModule, modules } from '@/lib/modules';
+import { accentStyles, getModule, moduleHref, modules } from '@/lib/modules';
 
 export function generateStaticParams() {
-  return modules.map(module => ({ slug: module.slug }));
+  return modules.filter(module => !module.href).map(module => ({ slug: module.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
@@ -19,6 +19,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
   const { slug } = await params;
   const module = getModule(slug);
   if (!module) notFound();
+  if (module.href) redirect(module.href);
 
   const a = accentStyles[module.accent];
   const related = modules.filter(m => m.group === module.group && m.slug !== module.slug);
@@ -86,7 +87,7 @@ export default async function ModulePage({ params }: { params: Promise<{ slug: s
                   const ra = accentStyles[r.accent];
                   return (
                     <li key={r.slug}>
-                      <Link href={`/modules/${r.slug}`} className="group flex items-center gap-3 rounded-xl p-3 transition-colors hover:bg-canvas">
+                      <Link href={moduleHref(r)} className="group flex items-center gap-3 rounded-xl p-3 transition-colors hover:bg-canvas">
                         <span className={`flex h-10 w-10 items-center justify-center rounded-xl ${ra.soft} ${ra.text}`}><Icon name={r.icon} size={18} /></span>
                         <span className="min-w-0 flex-1">
                           <span className="block text-[14px] font-semibold text-ink">{r.title}</span>
