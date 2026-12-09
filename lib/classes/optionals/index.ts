@@ -28,5 +28,6 @@ import { publicAdministration } from './public-administration';
 import { sociology } from './sociology';
 import { statistics } from './statistics';
 import { zoology } from './zoology';
+import { literatureModules } from './literature';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience, philosophy, physics, psir, psychology, publicAdministration, sociology, statistics, zoology];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience, philosophy, physics, psir, psychology, publicAdministration, sociology, statistics, zoology, ...literatureModules];
