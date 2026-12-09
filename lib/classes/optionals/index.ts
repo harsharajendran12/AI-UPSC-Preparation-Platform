@@ -23,7 +23,10 @@ import { medicalScience } from './medical-science';
 import { philosophy } from './philosophy';
 import { physics } from './physics';
 import { psir } from './psir';
+import { psychology } from './psychology';
+import { publicAdministration } from './public-administration';
+import { sociology } from './sociology';
 import { statistics } from './statistics';
 import { zoology } from './zoology';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience, philosophy, physics, psir, statistics, zoology];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience, philosophy, physics, psir, psychology, publicAdministration, sociology, statistics, zoology];
