@@ -17,5 +17,8 @@ import { geology } from './geology';
 import { history } from './history';
 import { law } from './law';
 import { management } from './management';
+import { mathematics } from './mathematics';
+import { mechanicalEngineering } from './mechanical-engineering';
+import { medicalScience } from './medical-science';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience];
