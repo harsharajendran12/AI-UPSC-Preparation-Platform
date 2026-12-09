@@ -20,5 +20,8 @@ import { management } from './management';
 import { mathematics } from './mathematics';
 import { mechanicalEngineering } from './mechanical-engineering';
 import { medicalScience } from './medical-science';
+import { physics } from './physics';
+import { statistics } from './statistics';
+import { zoology } from './zoology';
 
-export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience];
+export const optionalModules: OptionalModule[] = [agriculture, animalHusbandry, anthropology, botany, chemistry, civilEngineering, commerce, economics, electricalEngineering, geography, geology, history, law, management, mathematics, mechanicalEngineering, medicalScience, physics, statistics, zoology];
