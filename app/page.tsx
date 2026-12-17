@@ -3,7 +3,8 @@ import { Icon } from '@/components/icons';
 import { AnimatedNumber } from '@/components/animated-number';
 import { Hero, TodayPlan, TutorCard } from '@/components/dashboard-widgets';
 import { ProgressBar, ProgressRing, SectionHeader, stagger } from '@/components/ui';
-import { affairs, kpis, subjects, weeklyHours } from '@/lib/demo-data';
+import { kpis, subjects, weeklyHours } from '@/lib/demo-data';
+import { LatestNewsCard } from '@/components/current-affairs/latest-news-card';
 import { accentStyles, moduleHref, modules } from '@/lib/modules';
 
 export default function Dashboard() {
@@ -93,25 +94,7 @@ export default function Dashboard() {
 
       <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[repeat(2,minmax(0,1fr))]">
         {/* Current affairs */}
-        <section className="card animate-fade-up" style={stagger(0, 0, 420)}>
-          <SectionHeader eyebrow="The bigger picture" title="In the news, in context" href="/modules/current-affairs" linkLabel="All stories" />
-          <ul className="divide-y divide-line/70 px-3 py-2">
-            {affairs.map(a => (
-              <li key={a.title}>
-                <Link href="/modules/current-affairs" className="group flex items-center gap-4 rounded-xl px-3 py-3.5 transition-colors hover:bg-canvas">
-                  <div className="min-w-0 flex-1">
-                    <div className="flex items-center gap-2 text-[11px]">
-                      <span className="chip bg-sky-50 py-0.5 text-sky-700">{a.tag}</span>
-                      <span className="font-semibold text-subtle">{a.paper} · {a.read} read</span>
-                    </div>
-                    <h3 className="mt-1.5 text-[14px] font-semibold leading-snug text-ink transition-colors group-hover:text-brand">{a.title}</h3>
-                  </div>
-                  <Icon name="arrow" size={16} className="shrink-0 text-subtle transition-all group-hover:translate-x-1 group-hover:text-brand" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <LatestNewsCard />
 
         {/* Quick practice */}
         <section className="card animate-fade-up" style={stagger(0, 0, 480)}>

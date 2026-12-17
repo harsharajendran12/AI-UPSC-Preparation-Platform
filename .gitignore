@@ -7,3 +7,6 @@ coverage/
 .DS_Store
 .env*
 !.env.example
+
+# Current affairs archive
+.data/

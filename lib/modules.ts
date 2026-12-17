@@ -55,7 +55,7 @@ export const modules: Module[] = [
     ],
   },
   {
-    slug: 'current-affairs', title: 'Current Affairs', nav: 'Current Affairs', group: 'Learn', icon: 'news', accent: 'sky',
+    slug: 'current-affairs', title: 'Current Affairs', nav: 'Current Affairs', group: 'Learn', icon: 'news', accent: 'sky', href: '/current-affairs',
     description: 'Connect the news to the syllabus with concise context and clear examination relevance.',
     eyebrow: 'Context for the exam', action: 'Browse the digest', progress: 64,
     stats: [{ label: 'This week', value: '18' }, { label: 'Read', value: '12' }, { label: 'Notes', value: '9' }],
