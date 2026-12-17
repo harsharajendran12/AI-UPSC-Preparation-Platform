@@ -231,8 +231,9 @@ export async function getNewsDay(date: string | null, { backgroundNotes = true }
 
   // The archive is read first so that stories keep the ids their study notes are saved under.
   const days = latest ? [today, addDays(today, -1)] : [day];
-  const saved = (await Promise.all(days.map(readStories))).flat()
-    .filter(s => inWindow(Date.parse(s.publishedAt), istDate(new Date(s.publishedAt))));
+  // A story can be saved under two days when an outlet re-dates it, so the days are merged, not just joined.
+  const saved = mergeStories([], (await Promise.all(days.map(readStories))).flat()
+    .filter(s => inWindow(Date.parse(s.publishedAt), istDate(new Date(s.publishedAt)))));
   const merged = mergeStories(saved, live);
   const archived = merged.length - live.length;
 
@@ -241,6 +242,8 @@ export async function getNewsDay(date: string | null, { backgroundNotes = true }
     .map(s => (notes[s.id] ? { ...s, brief: notes[s.id] } : s))
     // A study note can overrule the keyword rules and set aside a story that is not examinable.
     .filter(s => s.brief?.relevant !== false)
+    // Ids must be unique: the page uses them as React keys.
+    .filter((s, i, all) => all.findIndex(o => o.id === s.id) === i)
     .sort((a, b) => b.score - a.score)
     .slice(0, MAX_STORIES);
 

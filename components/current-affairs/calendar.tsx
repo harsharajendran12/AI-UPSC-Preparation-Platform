@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 import { Icon } from '@/components/icons';
-import { EARLIEST_DATE } from '@/lib/current-affairs/dates';
+import { EARLIEST_DATE, formatDay, MONTHS } from '@/lib/current-affairs/dates';
 
 const WEEKDAYS = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -27,7 +27,7 @@ export function NewsCalendar({ selected, today, onSelect }: { selected: string |
     return { year: d.getUTCFullYear(), month: d.getUTCMonth() };
   });
 
-  const label = first.toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const label = `${MONTHS[view.month]} ${view.year}`;
   const years: number[] = [];
   for (let y = Number(today.slice(0, 4)); y >= Number(EARLIEST_DATE.slice(0, 4)); y--) years.push(y);
 
@@ -66,7 +66,7 @@ export function NewsCalendar({ selected, today, onSelect }: { selected: string |
           return (
             <button
               key={date} disabled={disabled} onClick={() => onSelect(date)}
-              aria-pressed={isSelected} aria-label={new Date(`${date}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}
+              aria-pressed={isSelected} aria-label={formatDay(date)}
               className={`relative flex aspect-square items-center justify-center rounded-lg text-[12.5px] font-medium transition
                 ${isSelected ? 'bg-brand text-white shadow-glow' : disabled ? 'cursor-default text-subtle/50' : 'text-ink hover:bg-brand-50 hover:text-brand'}
                 ${isToday && !isSelected ? 'ring-1 ring-inset ring-brand-200 font-semibold text-brand' : ''}`}

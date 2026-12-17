@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState, useTransition } from 'react';
 import { Icon } from '@/components/icons';
 import { stagger } from '@/components/ui';
 import { categories, categoryById, papers, sourceKinds } from '@/lib/current-affairs/categories';
-import { formatRelative, formatTime } from '@/lib/current-affairs/dates';
+import { formatDateTime, formatRelative, formatTime } from '@/lib/current-affairs/dates';
 import type { CategoryId, NewsDay, Paper, SourceKind, Story } from '@/lib/current-affairs/types';
 
 const REFRESH_MS = 10 * 60 * 1000;
@@ -208,7 +208,7 @@ function StoryCard({ story: s, index, now, latest }: { story: Story; index: numb
                 <div>
                   <div className="text-[10.5px] font-semibold uppercase tracking-wider text-saffron-600">For Prelims</div>
                   <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[12.5px] text-ink">
-                    {s.brief.prelims.map(f => <li key={f}>{f}</li>)}
+                    {s.brief.prelims.map((f, i) => <li key={i}>{f}</li>)}
                   </ul>
                 </div>
               )}
@@ -229,7 +229,7 @@ function StoryCard({ story: s, index, now, latest }: { story: Story; index: numb
           {s.source}
           <span className={`chip px-2 py-0.5 text-[10px] ${KIND_STYLE[s.kind]}`}>{kindLabel[s.kind]}</span>
         </span>
-        <span className="text-subtle" title={new Date(s.publishedAt).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}>
+        <span className="text-subtle" title={formatDateTime(s.publishedAt)}>
           {latest ? formatRelative(s.publishedAt, now) : formatTime(s.publishedAt)}
         </span>
         {more > 0 && (

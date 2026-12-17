@@ -29,14 +29,39 @@ export function addDays(date: string, days: number): string {
   return `${t.getUTCFullYear()}-${pad(t.getUTCMonth() + 1)}-${pad(t.getUTCDate())}`;
 }
 
+// Dates are formatted by hand, not with toLocaleString: the server's and the browser's locale data can
+// differ in small ways (“am” or “AM”, a comma or none), which breaks hydration of server-rendered pages.
+export const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+
+/** The parts of an instant as a clock in India shows them. */
+function istParts(iso: string) {
+  const d = new Date(Date.parse(iso) + IST_OFFSET_MS);
+  return { y: d.getUTCFullYear(), m: d.getUTCMonth(), d: d.getUTCDate(), h: d.getUTCHours(), min: d.getUTCMinutes() };
+}
+
+/** “Thursday, 17 December 2026”. */
 export function formatLong(date: string): string {
   const [y, m, d] = date.split('-').map(Number);
-  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return `${WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]}, ${d} ${MONTHS[m - 1]} ${y}`;
+}
+
+/** “17 December 2026”. */
+export function formatDay(date: string): string {
+  const [y, m, d] = date.split('-').map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
 /** “14:05” in IST. */
 export function formatTime(iso: string): string {
-  return new Date(iso).toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Asia/Kolkata' });
+  const p = istParts(iso);
+  return `${pad(p.h)}:${pad(p.min)}`;
+}
+
+/** “17 December 2026, 14:05 IST”. */
+export function formatDateTime(iso: string): string {
+  const p = istParts(iso);
+  return `${p.d} ${MONTHS[p.m]} ${p.y}, ${pad(p.h)}:${pad(p.min)} IST`;
 }
 
 /** “3 h ago”, “Yesterday”, or a date. */
@@ -47,5 +72,6 @@ export function formatRelative(iso: string, now = Date.now()): string {
   const hours = Math.round(mins / 60);
   if (hours < 24) return `${hours} h ago`;
   if (istDate(new Date(iso)) === addDays(istDate(now), -1)) return 'Yesterday';
-  return new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' });
+  const p = istParts(iso);
+  return `${p.d} ${MONTHS[p.m].slice(0, 3)}`;
 }
